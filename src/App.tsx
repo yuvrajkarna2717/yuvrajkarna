@@ -13,6 +13,7 @@ const Home = lazy(() => import("./Home/Home"));
 const Story = lazy(() => import("./Home/Story"));
 const Uses = lazy(() => import("./pages/Uses"));
 const Certificates = lazy(() => import("./pages/Certificates"));
+const WakeEarlyPrivacy = lazy(() => import("./pages/WakeEarlyPrivacy"));
 const BlogList = lazy(() => import("./pages/BlogList"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const PersonalPage = lazy(() => import("./pages/PersonalPage"));
@@ -70,6 +71,7 @@ export default function App() {
             <Route path="/story" element={<Story />} />
             <Route path="/uses" element={<Uses />} />
             <Route path="/certificates" element={<Certificates />} />
+            <Route path="/wakeearly/privacy" element={<WakeEarlyPrivacy />} />
             {/* Private entry point — password gate */}
             <Route path="/personal" element={<PersonalPage />} />
             {/* Protected routes — redirect to /personal when unauthenticated */}

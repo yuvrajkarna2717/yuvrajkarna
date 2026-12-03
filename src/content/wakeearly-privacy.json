@@ -1,0 +1,269 @@
+{
+  "title": "WakeEarly Privacy Policy",
+  "description": "Privacy policy for WakeEarly, an Android alarm clock that counts your push-ups or squats with the camera. It collects no data and has no internet permission.",
+  "app": {
+    "name": "WakeEarly",
+    "platform": "Android",
+    "packageName": "com.yuvrajkarna.wakeearly",
+    "appliesTo": "Version 0.3.0 and later"
+  },
+  "lastUpdated": "4 December 2026",
+  "email": "yuvrajkarna.code@gmail.com",
+  "intro": "WakeEarly is an alarm clock for Android. To switch an alarm off, you do push-ups or squats in front of the camera. This policy says exactly what the app does with your information. The short answer is that it collects none.",
+  "summary": [
+    "WakeEarly collects no personal data. Nothing you do in the app is sent to me or to anyone else.",
+    "The app does not have the Android internet permission, so it cannot send data over the network.",
+    "There is no account, no advertising, no analytics and no crash reporting.",
+    "The camera is used only to count your reps. Camera images are analysed on your phone and are never saved, recorded or sent.",
+    "Your alarms and settings stay on your phone and are deleted when you uninstall the app."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "Who is responsible",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "WakeEarly is made by Yuvraj Karna, an individual developer based in India. In this policy, \"I\" means Yuvraj Karna. You can contact me at [{{email}}](mailto:{{email}})."
+        },
+        {
+          "type": "p",
+          "text": "This policy covers the WakeEarly app only. It does not cover this website, which is my separate portfolio site."
+        }
+      ]
+    },
+    {
+      "id": "collect",
+      "heading": "What the app collects",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nothing. I run no server for this app and the app has no way to reach one, so I never receive any information about you or your use of the app."
+        },
+        {
+          "type": "p",
+          "text": "Specifically, the app has none of the following:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "An account, sign-up or login.",
+            "Advertising, or any advertising or tracking identifier.",
+            "Analytics or usage statistics.",
+            "Crash reporting.",
+            "Access to your location, contacts, microphone, photos, files, phone or SMS.",
+            "Any sharing of your information with other companies."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "heading": "No internet access",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The release version of WakeEarly does not request the Android internet permission. Android does not let an app without that permission send or receive data over the network."
+        },
+        {
+          "type": "p",
+          "text": "The only network-related permission is \"view network connections\" (ACCESS_NETWORK_STATE). A software library adds it, and it only lets an app ask Android whether a connection exists. It cannot send or receive data, and WakeEarly's own code does not use it."
+        },
+        {
+          "type": "p",
+          "text": "The pose-detection library the app uses (Google MediaPipe) normally includes a component that reports usage statistics. In WakeEarly that component is removed, together with the internet permission it would need."
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "heading": "Camera",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "WakeEarly uses the camera for one purpose: counting your push-ups or squats. The camera is used when an alarm that needs exercise is ringing, and when you start an exercise session yourself. You choose the front or back camera in Settings."
+        },
+        { "type": "p", "text": "How it works:" },
+        {
+          "type": "ul",
+          "items": [
+            "Each camera frame is passed to a pose-detection model (Google MediaPipe Pose Landmarker). The model file is part of the app, so it runs entirely on your phone.",
+            "The model finds the positions of your body joints in the frame. The app uses those positions to count repetitions.",
+            "Frames are held in memory only for the moment they are analysed. They are not recorded, not saved to your phone's storage or gallery, and not sent anywhere.",
+            "The camera stops when the session ends or you leave the screen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "You can refuse or withdraw the camera permission at any time in Android Settings. The app then cannot use the camera."
+        }
+      ]
+    },
+    {
+      "id": "stored",
+      "heading": "Data stored on your phone",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "So that your alarms still ring after you close the app or restart the phone, the app saves the following on your phone:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Your alarms: time, repeat days, on or off, the label you typed, the exercise and number of reps, whether strict mode is on, and the alarm sound you chose (the sound's name and where Android keeps it, not a copy of the sound).",
+            "Your settings: snooze length and limit, vibration, gradual volume increase, front or back camera, 24-hour clock, counting aloud, touch vibration, timer sound, and whether you have finished the first-run introduction.",
+            "The state of an alarm that is ringing or about to ring, such as how many times it has been snoozed, so it can ring and snooze correctly.",
+            "The state of your timer, Pomodoro session and stopwatch."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The app does not keep a history of your push-ups or squats, and it does not save photos or video."
+        },
+        {
+          "type": "p",
+          "text": "This data lives in the app's private storage, which Android keeps separate from other apps. It is kept in the part of storage that can be read before you unlock the phone after a restart, so that alarms can be set again on time. Android backup is switched off for the app, so this data is not copied to your Google account."
+        },
+        {
+          "type": "p",
+          "text": "The app adds no encryption of its own. A screen lock on your phone is what protects this data if someone else holds your phone."
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "heading": "Sound, voice and vibration",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Alarm and timer sounds: the app plays the sound you picked (an Android alarm tone or a sound or music file Android's picker gives it access to). If that is unavailable it plays your phone's default alarm tone, and if that fails, a short sound inside the app. The app does not copy, upload or scan your sound files.",
+            "Counting aloud: if \"count aloud\" is on, the app asks your phone's built-in text-to-speech engine to say the count (\"one\", \"two\" and so on, and \"done\"). Which engine speaks, and whether it can use an online voice, is decided by that engine and your phone's settings, under that engine's own privacy policy. WakeEarly itself cannot go online.",
+            "Vibration: the app uses your phone's vibration motor for alarms and, if you leave it on, for taps on buttons."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "heading": "Phone settings the app checks",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To warn you when an alarm might not be heard, the app reads some settings of your phone: whether notifications are on, whether exact alarms and full-screen alerts are allowed, whether battery restrictions apply to the app, how loud the alarm volume is, and whether Do Not Disturb would block alarms. The app only uses these to show warnings on the screen. They are not sent anywhere."
+        }
+      ]
+    },
+    {
+      "id": "permissions",
+      "heading": "Permissions and why the app asks for them",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Permission", "What it is for"],
+          "rows": [
+            ["Camera", "Counting your push-ups or squats, as described above."],
+            [
+              "Notifications",
+              "Showing the ringing alarm and timer notifications, with Stop and Snooze buttons."
+            ],
+            [
+              "Exact alarms (USE_EXACT_ALARM; on Android 12 and 12L also SCHEDULE_EXACT_ALARM)",
+              "Ringing at the exact minute you set. This is the core job of an alarm clock."
+            ],
+            [
+              "Full-screen alerts",
+              "Opening the alarm screen over the lock screen when an alarm rings."
+            ],
+            [
+              "Run at startup",
+              "Setting your alarms again after the phone restarts, and after the clock, the time zone or the app version changes."
+            ],
+            [
+              "Foreground service and media playback",
+              "Keeping the alarm or timer sound playing until you stop it."
+            ],
+            [
+              "Keep the phone awake (wake lock)",
+              "Waking the phone when an alarm rings."
+            ],
+            [
+              "Vibration",
+              "Vibrating when an alarm rings, and for touch feedback."
+            ],
+            [
+              "View network connections",
+              "Added by a library. It cannot send or receive data. See \"No internet access\" above."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The app does not ask for internet, location, contacts, microphone, phone, SMS, storage or photo access."
+        }
+      ]
+    },
+    {
+      "id": "third-parties",
+      "heading": "Other software in the app",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "WakeEarly includes Google MediaPipe (pose detection on your phone), AndroidX CameraX (camera access) and React Native (the app framework). They run inside the app on your phone. Because the app has no internet permission, none of them can send data out."
+        },
+        {
+          "type": "p",
+          "text": "If you install WakeEarly from Google Play, Google handles the download and updates. If you have turned on sharing of usage and diagnostics on your phone, Google may also give me anonymous summaries such as install counts and crash rates. That comes from Google Play and Android, not from the app, and is covered by [Google's Privacy Policy](https://policies.google.com/privacy)."
+        }
+      ]
+    },
+    {
+      "id": "children",
+      "heading": "Children",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "WakeEarly is not directed at children under 13. The app collects no information from anyone, of any age."
+        }
+      ]
+    },
+    {
+      "id": "choices",
+      "heading": "Your choices and rights",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "I hold no personal data about you, so there is nothing for me to show, correct, export or delete. Everything is on your phone and under your control:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Delete an alarm in the app to remove it.",
+            "Change or withdraw any permission in Android Settings, under Apps, WakeEarly, Permissions.",
+            "Remove all saved data by choosing Clear storage for WakeEarly in Android Settings, or by uninstalling the app."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "Changes to this policy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If this policy changes, the new version will be posted at this address with a new \"Last updated\" date."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Questions about this policy or the app: [{{email}}](mailto:{{email}})."
+        }
+      ]
+    }
+  ]
+}

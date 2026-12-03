@@ -31,6 +31,12 @@
   </url>
 
   <url>
+    <loc>https://yuvrajkarna.pages.dev/wakeearly/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
     <loc>https://yuvrajkarna.pages.dev/blog/how-i-reduced-bundle-size</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

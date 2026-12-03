@@ -17,6 +17,7 @@ const staticRoutes = [
   { path: "/story", priority: "0.7", changefreq: "monthly" },
   { path: "/certificates", priority: "0.6", changefreq: "monthly" },
   { path: "/uses", priority: "0.6", changefreq: "monthly" },
+  { path: "/wakeearly/privacy", priority: "0.4", changefreq: "yearly" },
 ];
 
 function frontmatterFlag(raw, key) {
